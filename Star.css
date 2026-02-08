@@ -1,0 +1,39 @@
+#circleSVG {
+  opacity: 1;
+  transition: all 1s linear;
+}
+
+#circleSVG:hover {
+
+  fill: red;
+  opacity: .5;
+  transform: scale(5);
+}
+
+#circleSVG{
+  position: absolute;
+  left: 1000px;
+  top: 550px;
+}
+
+
+@keyframes cfade {
+  0%   { transform: translate(0, -200px);}
+  100% { transform: translate(0, 0);}
+}
+
+#circleSVG {
+  animation: tfade 10.0s;
+  transform-origin: center;
+}
+
+@keyframes tfade {
+  0%   { transform: rotate(360deg);}
+  100% { transform: rotate(0deg);}
+}
+
+p{
+         position: absolute;
+  left: 1000px;
+  top: 100px;
+} 
